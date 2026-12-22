@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="./images/logo.png" alt="Logo du site" width="50" height="50">
+            <span class="nom-logo">Mon site</span>
+        </div>
+
+        <div class="onglet">
+            <a href="#accueil" class="menu-link">Accueil</a>
+            <a href="#service" class="menu-link">Services</a>
+            <a href="#apropos" class="menu-link">À propos</a>
+            <a href="#galerie" class="menu-link">Galerie</a>
+            <a href="#contact" class="menu-link">Contact</a>
+        </div>
+
+    </nav>
+
+    <hr>
+
+    <div class="salutation">
+        <div class="image-salutation">
+            <img src="./images/accueil.jpg" alt="Image de salutation" width="500" height="200">
+        </div>
+
+        <div class="text-salutation">
+            <h1>Bienvenue sur mon site !</h1>
+            <p>Découvrez nos services et notre galerie.</p>
+            <a href="#contact">Contactez-nous</a>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="serivices">
+        <div class="service-info">
+        <h2>Nos Services</h2>
+            <ul>
+                <li>Service 1</li>
+                <li>Service 2</li>
+                <li>Service 3</li>
+            </ul>
+        </div>
+
+        <div class="service-table">
+            <table border="1"  >
+                <tr>
+                    <th>Service</th>
+                    <th>Description</th>
+                    <th>Prix</th>
+                </tr>
+                <tr>
+                    <td>Service 1</td>
+                    <td>Description du service 1</td>
+                    <td>100€</td>
+                </tr>
+                <tr>
+                    <td>Service 2</td>
+                    <td>Description du service 2</td>
+                    <td>200€</td>
+                </tr>
+                <tr>
+                    <td>Service 3</td>
+                    <td>Description du service 3</td>
+                    <td>300€</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <hr>
+
+
+    <div class="apropos">
+        <div class="image-apropos">
+          <img src="./images/apropos.jpg" alt="Image à propos" width="400" height="200">
+        </div>
+
+        <div class="text-apropos">
+           <h2>À propos de nous</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur <br> adipiscing elit.  rSed do eiusmod tempor <br> incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+
+        <div class="carte-apropos">
+         <h2> Nos atouts</h2>
+
+        <ul>
+            <li>Atout 1</li>
+            <li>Atout 2</li>
+            <li>Atout 3</li>
+        </ul>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="contact">
+        <div class="contact-text">
+            <h2>Contactez-nous</h2>
+            <p>Pour toute question, n'hésitez pas à nous contacter.</p>
+            <a href="#">contact@exemple.com</a>
+            <p>+33 1 23 45 67 89</p>
+            <p>123 Rue Exemple, 75000 Paris</p>
+        </div>
+
+        <div class="contact-form">
+            <form action="#" method="post">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required> <br>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required> <br>
+
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" rows="4" required></textarea> <br>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+
+    </div>
+    
+</body>
+</html>

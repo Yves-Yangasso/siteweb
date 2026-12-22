@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+
+}
+
+.nom-logo{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.menu-link{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 0 10px;
+}
+
+.menu-link:hover{
+    color: #ff0000;
+}
+
+.salutation{
+    display: flex;
+    padding: 10px;
+}
+
+.text-salutation{
+    margin: 10px;
+    font-size: 20px;
+    text-align: justify;
+}
+
+.serivices{
+    display: flex;
+    margin: 20px;
+    justify-content: space-between;
+}
+
+.service-info{
+   padding: 10px;
+}
+
+.service-info h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.service-info ul{
+   margin-left: 20px;
+}
+
+.service-table table{
+    width: 500px;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+.service-table th, .service-table td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+ .service-table th{
+    background-color: #cdc3c3;
+ }
+
+ .apropos{
+    display:flex;
+    margin: 20px;
+    justify-content: space-between;
+ }
+
+ .text-apropos{
+    margin: 10px;
+    font-size: 20px;
+    text-align: justify;
+ }
+
+ .carte-apropos{
+    width: 300px;
+    height: 150px;
+    background-color: #67b3cf;
+    margin: 10px;
+    padding: 10px;
+ }
+
+ .carte-apropos h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+ }
+
+ .carte-apropos ul{
+    margin-left: 20px;
+ }
+
+ .contact{
+    display:flex;
+    margin: 20px;
+    justify-content: space-between;
+ }
+
+ .contact-text h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+ }
+
+ .contact-text p{
+    margin: 10px;
+    font-size: 20px;
+    text-align: justify;
+ }
+
+ .contact-form{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 10px;
+ }
+
+ .contact-form input, .contact-form textarea{
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 16px;
+ }
+
+ .contact-form button{
+    padding: 10px;
+    font-size: 16px;
+    background-color: #67b3cf;
+    color: white;
+    border: none;
+    cursor: pointer;
+ }
